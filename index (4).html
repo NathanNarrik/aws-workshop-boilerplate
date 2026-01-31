@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My AWS Workshop Website</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            padding: 50px;
+            max-width: 800px;
+            width: 100%;
+            animation: fadeIn 0.8s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        h1 {
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            text-align: center;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.2em;
+        }
+
+        .success-badge {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-align: center;
+            margin: 30px 0;
+            font-weight: bold;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .info-section {
+            background: #f8f9fa;
+            padding: 25px;
+            border-radius: 10px;
+            margin: 25px 0;
+            border-left: 4px solid #667eea;
+        }
+
+        .info-section h2 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.5em;
+        }
+
+        .info-section p {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        ul {
+            margin-left: 20px;
+            margin-top: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 2px solid #e0e0e0;
+            color: #888;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 40px;
+            border-radius: 50px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .cta-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        code {
+            background: #f4f4f4;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: 'Courier New', monospace;
+            color: #e83e8c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 My First AWS Website</h1>
+        <p class="subtitle">Deployed on Amazon S3</p>
+
+        <div class="success-badge">
+            ✅ Congratulations! Your website is live on AWS!
+        </div>
+
+        <div class="info-section">
+            <h2>What You Just Did</h2>
+            <p>You successfully deployed a static website using <strong>Amazon S3</strong>, one of the most popular cloud storage services in the world.</p>
+            <ul>
+                <li>Created an S3 bucket (your cloud storage container)</li>
+                <li>Uploaded HTML files to the cloud</li>
+                <li>Configured static website hosting</li>
+                <li>Made your website publicly accessible</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>Customize This Website</h2>
+            <p>This is <strong>your</strong> website now! Here's what you can do:</p>
+            <ul>
+                <li>Edit the <code>index.html</code> file to change the content</li>
+                <li>Add your own images, CSS, and JavaScript</li>
+                <li>Upload additional pages like <code>about.html</code> or <code>contact.html</code></li>
+                <li>Update and re-upload to see changes instantly</li>
+            </ul>
+        </div>
+
+        <div class="info-section">
+            <h2>Next Steps</h2>
+            <p>Now that you understand S3, explore more AWS services:</p>
+            <ul>
+                <li><strong>EC2:</strong> Run applications on virtual servers</li>
+                <li><strong>CloudFront:</strong> Make your website faster with a CDN</li>
+                <li><strong>Route 53:</strong> Connect a custom domain name</li>
+                <li><strong>Lambda:</strong> Add serverless backend functionality</li>
+            </ul>
+        </div>
+
+        <div style="text-align: center;">
+            <a href="#" class="cta-button" onclick="alert('Add your own links and functionality!'); return false;">Learn More About AWS</a>
+        </div>
+
+        <div class="footer">
+            <p>Built during the AWS Workshop</p>
+            <p>Hosted on Amazon S3 | Part of AWS Free Tier</p>
+        </div>
+    </div>
+
+    <script>
+        // Add some interactivity
+        document.addEventListener('DOMContentLoaded', function() {
+            console.log('🎉 Welcome to your AWS-hosted website!');
+            console.log('💡 Tip: Open the browser console (F12) to see this message');
+            
+            // Fun fact that changes
+            const facts = [
+                "S3 can store unlimited amounts of data!",
+                "AWS has data centers in 33 geographic regions worldwide!",
+                "Netflix runs almost entirely on AWS!",
+                "S3 stores trillions of objects and regularly peaks at millions of requests per second!"
+            ];
+            
+            const randomFact = facts[Math.floor(Math.random() * facts.length)];
+            console.log('🔍 AWS Fun Fact: ' + randomFact);
+        });
+    </script>
+</body>
+</html>
